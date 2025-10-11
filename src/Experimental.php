@@ -18,7 +18,7 @@ use RA7\Framework\System\Exception\ExceptionTypesEnum;
  * @github <https://github.com/Ruslan-A7>
  */
 
-class Experimental {
+class Experimental extends Exception {
 
     /**
      * Створити сповіщення про експериментальний функціонал.

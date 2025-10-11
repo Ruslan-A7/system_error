@@ -18,7 +18,7 @@ use RA7\Framework\System\Exception\ExceptionTypesEnum;
  * @github <https://github.com/Ruslan-A7>
  */
 
-class Deprecated {
+class Deprecated extends Exception {
 
     /**
      * Створити сповіщення про застарілий функціонал.

@@ -17,7 +17,7 @@ use RA7\Framework\System\Exception\ExceptionTypesEnum;
  * @license RA7 Open Free License
  * @github <https://github.com/Ruslan-A7>
  */
-class Notice {
+class Notice extends Exception {
 
     /**
      * Створити сповіщення.

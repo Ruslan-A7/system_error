@@ -19,7 +19,7 @@ use RA7\Framework\System\Exception\ExceptionTypesEnum;
  * @github <https://github.com/Ruslan-A7>
  */
 
-class DevOnly {
+class DevOnly extends Exception {
 
     /**
      * Створити виняток лише для розробника.
