@@ -5,8 +5,8 @@ namespace RA7\Framework\System\Error;
 use RA7\Framework\System\Exception\Exception;
 use Throwable;
 use RA7\Framework\System\Exception\ExceptionDetails;
-use RA7\Framework\System\Enums\InitiatorsEnum;
-use RA7\Framework\System\Exception\ExceptionTypesEnum;
+use RA7\Framework\System\Enums\EventInitiatorsEnum;
+use RA7\Framework\System\Exception\TypesEventsEnum;
 
 /**
  * Фатальна помилка фреймворку що приводить до зупинки його роботи.
@@ -26,7 +26,7 @@ class Error extends Exception {
      * @param null|Throwable $previous попередній виняток/помилка (використовується для відстеження ланцюжків винятків)
      */
     public function __construct(string $message, int $code = 0, ?Throwable $previous = null) {
-        $this->details = new ExceptionDetails(InitiatorsEnum::Framework, ExceptionTypesEnum::Error);
+        $this->details = new ExceptionDetails(EventInitiatorsEnum::Framework, TypesEventsEnum::Error);
 
         parent::__construct($message, $this->details, $code, $previous);
     }

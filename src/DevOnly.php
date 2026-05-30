@@ -5,8 +5,8 @@ namespace RA7\Framework\System\Error;
 use RA7\Framework\System\Exception\Exception;
 use Throwable;
 use RA7\Framework\System\Exception\ExceptionDetails;
-use RA7\Framework\System\Enums\InitiatorsEnum;
-use RA7\Framework\System\Exception\ExceptionTypesEnum;
+use RA7\Framework\System\Enums\EventInitiatorsEnum;
+use RA7\Framework\System\Exception\TypesEventsEnum;
 
 /**
  * Виняток фреймворку лише для розробника - призначено для винятків не доступних користувачам, а лише розробникам
@@ -28,7 +28,7 @@ class DevOnly extends Exception {
      * @param null|Throwable $previous попередній виняток (використовується для відстеження ланцюжків винятків)
      */
     public function __construct(string $message, int $code = 0, ?Throwable $previous = null) {
-        $this->details = new ExceptionDetails(InitiatorsEnum::Framework, ExceptionTypesEnum::DevOnly);
+        $this->details = new ExceptionDetails(EventInitiatorsEnum::Framework, TypesEventsEnum::DevOnly);
 
         parent::__construct($message, $this->details, $code, $previous);
     }
